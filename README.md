@@ -37,7 +37,7 @@
 <img width="1913" height="957" alt="Screenshot 2026-12-03 110225" src="https://github.com/user-attachments/assets/2991e87e-348f-4e1c-9a4a-470c098cdc8f" />
 
 
-### Name:AKASH j
+### Name:AKASH J
 ### Register Number:26010217
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
